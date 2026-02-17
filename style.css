@@ -37,6 +37,7 @@ h1, h2, h3 {
 
 .logo img, .search-icon img {
     height: 30px;
+}
 
 .hero {
     background-image: url("images/background.png");
